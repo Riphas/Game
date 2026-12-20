@@ -1,0 +1,136 @@
+{
+  "ids": [
+    "imperial_union",
+    "trade_alliance",
+    "free_anarchists",
+    "church_of_humanity",
+    "survivors",
+    "bandits",
+    "robots",
+    "mutants",
+    "former",
+    "black_mass"
+  ],
+  "relations": {
+    "imperial_union": {
+      "imperial_union": "TBD",
+      "trade_alliance": "TBD",
+      "free_anarchists": "TBD",
+      "church_of_humanity": "TBD",
+      "survivors": "TBD",
+      "bandits": "TBD",
+      "robots": "TBD",
+      "mutants": "TBD",
+      "former": "TBD",
+      "black_mass": "TBD"
+    },
+    "trade_alliance": {
+      "imperial_union": "TBD",
+      "trade_alliance": "TBD",
+      "free_anarchists": "TBD",
+      "church_of_humanity": "TBD",
+      "survivors": "TBD",
+      "bandits": "TBD",
+      "robots": "TBD",
+      "mutants": "TBD",
+      "former": "TBD",
+      "black_mass": "TBD"
+    },
+    "free_anarchists": {
+      "imperial_union": "TBD",
+      "trade_alliance": "TBD",
+      "free_anarchists": "TBD",
+      "church_of_humanity": "TBD",
+      "survivors": "TBD",
+      "bandits": "TBD",
+      "robots": "TBD",
+      "mutants": "TBD",
+      "former": "TBD",
+      "black_mass": "TBD"
+    },
+    "church_of_humanity": {
+      "imperial_union": "TBD",
+      "trade_alliance": "TBD",
+      "free_anarchists": "TBD",
+      "church_of_humanity": "TBD",
+      "survivors": "TBD",
+      "bandits": "TBD",
+      "robots": "TBD",
+      "mutants": "TBD",
+      "former": "TBD",
+      "black_mass": "TBD"
+    },
+    "survivors": {
+      "imperial_union": "TBD",
+      "trade_alliance": "TBD",
+      "free_anarchists": "TBD",
+      "church_of_humanity": "TBD",
+      "survivors": "TBD",
+      "bandits": "TBD",
+      "robots": "TBD",
+      "mutants": "TBD",
+      "former": "TBD",
+      "black_mass": "TBD"
+    },
+    "bandits": {
+      "imperial_union": "TBD",
+      "trade_alliance": "TBD",
+      "free_anarchists": "TBD",
+      "church_of_humanity": "TBD",
+      "survivors": "TBD",
+      "bandits": "TBD",
+      "robots": "TBD",
+      "mutants": "TBD",
+      "former": "TBD",
+      "black_mass": "TBD"
+    },
+    "robots": {
+      "imperial_union": "TBD",
+      "trade_alliance": "TBD",
+      "free_anarchists": "TBD",
+      "church_of_humanity": "TBD",
+      "survivors": "TBD",
+      "bandits": "TBD",
+      "robots": "TBD",
+      "mutants": "TBD",
+      "former": "TBD",
+      "black_mass": "TBD"
+    },
+    "mutants": {
+      "imperial_union": "TBD",
+      "trade_alliance": "TBD",
+      "free_anarchists": "TBD",
+      "church_of_humanity": "TBD",
+      "survivors": "TBD",
+      "bandits": "TBD",
+      "robots": "TBD",
+      "mutants": "TBD",
+      "former": "TBD",
+      "black_mass": "TBD"
+    },
+    "former": {
+      "imperial_union": "TBD",
+      "trade_alliance": "TBD",
+      "free_anarchists": "TBD",
+      "church_of_humanity": "TBD",
+      "survivors": "TBD",
+      "bandits": "TBD",
+      "robots": "TBD",
+      "mutants": "TBD",
+      "former": "TBD",
+      "black_mass": "TBD"
+    },
+    "black_mass": {
+      "imperial_union": "TBD",
+      "trade_alliance": "TBD",
+      "free_anarchists": "TBD",
+      "church_of_humanity": "TBD",
+      "survivors": "TBD",
+      "bandits": "TBD",
+      "robots": "TBD",
+      "mutants": "TBD",
+      "former": "TBD",
+      "black_mass": "TBD"
+    }
+  }
+}

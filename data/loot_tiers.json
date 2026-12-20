@@ -1,0 +1,29 @@
+{
+  "tiers": [
+    {
+      "id": "gray",
+      "name": "Gray",
+      "numeric": "TBD"
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "numeric": "TBD"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "numeric": "TBD"
+    },
+    {
+      "id": "epic",
+      "name": "Epic",
+      "numeric": "TBD"
+    },
+    {
+      "id": "legendary",
+      "name": "Legendary",
+      "numeric": "TBD"
+    }
+  ]
+}
